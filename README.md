@@ -30,6 +30,8 @@
 4. Review the current submission terms and any applicable fee shown by the site. Submit through the official form, not a public GitHub comment.
 5. The directory reviews submissions before listing them. A submission does not guarantee publication, placement, uptime, or a recommendation.
 
+As of 1 January 2027, the site shows a review fee of 1,000 VMESH (six confirmations) or €9.90 via manual PayPal Goods & Services. Check the form for current terms. Payment unlocks manual review, not guaranteed listing.
+
 Never send a private key, seed phrase, RPC password, API token, login link, or private network address. Do not put private contact or payment details into public issues.
 
 ### Data you can trust—and limitations
