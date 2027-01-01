@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Apply to list a mining pool
+    url: https://minerchainlist.com/submit/pool
+    about: Official submission and manual review for pool operators.
+  - name: Submit a proof-of-work coin
+    url: https://minerchainlist.com/submit/coin
+    about: Official application for project teams.
+  - name: Public data status
+    url: https://minerchainlist.com/status
+    about: Check endpoint freshness and monitoring coverage before reporting an issue.
