@@ -19,7 +19,7 @@
 | [Mining pools](https://minerchainlist.com/pools) | Payout models, fees, Stratum endpoints and reported metrics |
 | [Data status](https://minerchainlist.com/status) | Availability and freshness of observed data |
 | [Widgets](https://minerchainlist.com/widgets) | Embeddable directory widgets |
-| [Submit a pool](https://minerchainlist.com/submit/pool) | Official application for pool operators |
+| [Submit a pool](https://minerchainlist.com/submit/pool) | Free official application for pool operators |
 | [Submit a coin](https://minerchainlist.com/submit/coin) | Official application for project teams |
 
 ### Run a mining pool? Apply for a listing.
@@ -27,10 +27,10 @@
 1. Open the **[official pool submission form](https://minerchainlist.com/submit/pool)**.
 2. Provide the supported network, pool name, website, public Stratum endpoint, payout scheme, fee and region.
 3. Include a publicly accessible, read-only JSON statistics API if available. An application can also be reviewed without automatically collected metrics.
-4. Review the current submission terms and any applicable fee shown by the site. Submit through the official form, not a public GitHub comment.
+4. Submit your free basic listing through the official form, not a public GitHub comment. Save the private status link.
 5. The directory reviews submissions before listing them. A submission does not guarantee publication, placement, uptime, or a recommendation.
 
-As of 1 January 2027, the site shows a review fee of 1,000 VMESH (six confirmations) or €9.90 via manual PayPal Goods & Services. Check the form for current terms. Payment unlocks manual review, not guaranteed listing.
+**Basic pool listings are free.** Every application is reviewed manually; optional [Featured placement](https://minerchainlist.com/featured) (250 VMESH for 30 days, as displayed on the site) and [Publisher Pages](https://minerchainlist.com/publisher) are separate, clearly labeled advertising products for approved listings. Coin submissions retain the existing review fee (1,000 VMESH or €9.90 via manual PayPal Goods & Services); check the live form for current terms.
 
 Never send a private key, seed phrase, RPC password, API token, login link, or private network address. Do not put private contact or payment details into public issues.
 
@@ -51,9 +51,9 @@ This repository contains **public documentation and feedback**, not the producti
 
 [MinerChainList](https://minerchainlist.com/) ist ein öffentliches technisches Verzeichnis für Proof-of-Work-Netzwerke und Mining-Pools. Vergleiche Poolgebühren, Auszahlungsmodelle, Stratum-Endpunkte und veröffentlichte Messdaten. Fehlende oder alte Daten sind kein Nachweis für aktuelle Aktivität. Mining-Erträge sind nicht garantiert.
 
-**Betreiber eines Mining-Pools?** Nutze das [offizielle Einreichungsformular](https://minerchainlist.com/submit/pool). Gib Coin/Netzwerk, Poolname, öffentliche Webseite, Stratum-Endpunkt, Auszahlungsmodell, Gebühr, Region und optional eine öffentliche Read-only-JSON-API an. Beachte die auf der Webseite angezeigten Einreichungsbedingungen und gegebenenfalls Gebühren. Jede Aufnahme wird geprüft; eine Bewerbung ist keine automatische Freischaltung.
+**Betreiber eines Mining-Pools?** Nutze das [offizielle Einreichungsformular](https://minerchainlist.com/submit/pool). Gib Coin/Netzwerk, Poolname, öffentliche Webseite, Stratum-Endpunkt, Auszahlungsmodell, Gebühr, Region und optional eine öffentliche Read-only-JSON-API an. Der Basis-Pooleintrag ist kostenlos. Speichere den privaten Statuslink. Jede Aufnahme wird manuell geprüft; eine Bewerbung ist keine automatische Freischaltung. Optionale [Featured-Platzierungen](https://minerchainlist.com/featured) und Publisher-Seiten sind klar gekennzeichnete Werbung für bereits freigegebene Einträge.
 
-Coin-Entwickler können ihre Projekte über [Coin einreichen](https://minerchainlist.com/submit/coin) vorstellen. Eine Übersicht über die Aktualität der Daten findest du unter [Datenstatus](https://minerchainlist.com/status). Feedback, Fehler und Ideen sind über [GitHub Issues](https://github.com/ati1993de/MinerChainList/issues) willkommen. Private Kontaktdaten, Schlüssel und Zugangsdaten gehören nicht in öffentliche Issues.
+Coin-Entwickler können ihre Projekte über [Coin einreichen](https://minerchainlist.com/submit/coin) vorstellen; hierfür gelten weiterhin die dort ausgewiesenen Prüfgebühren. Eine Übersicht über die Aktualität der Daten findest du unter [Datenstatus](https://minerchainlist.com/status). Feedback, Fehler und Ideen sind über [GitHub Issues](https://github.com/ati1993de/MinerChainList/issues) willkommen. Private Kontaktdaten, Schlüssel und Zugangsdaten gehören nicht in öffentliche Issues.
 
 Das Repository dient der Dokumentation und Community. Der produktive Backend-Quellcode, Datenbanken und Zugangsdaten werden hier nicht veröffentlicht.
 
