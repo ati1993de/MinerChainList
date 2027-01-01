@@ -32,6 +32,8 @@
 
 **Basic pool listings are free.** Every application is reviewed manually; optional [Featured placement](https://minerchainlist.com/featured) (250 VMESH for 30 days, as displayed on the site) and [Publisher Pages](https://minerchainlist.com/publisher) are separate, clearly labeled advertising products for approved listings. Coin submissions retain the existing review fee (1,000 VMESH or €9.90 via manual PayPal Goods & Services); check the live form for current terms.
 
+**Optional affiliate promotion:** eligible approved pool operators may request an individually tagged Power Mining affiliate link. Only a verified first purchase with settled commission, manually reviewed by MinerChainList, qualifies for a one-time 30-day Featured placement. We may receive commission; no purchase is necessary for basic listing. [Instructions and current terms](https://minerchainlist.com/featured).
+
 Never send a private key, seed phrase, RPC password, API token, login link, or private network address. Do not put private contact or payment details into public issues.
 
 ### Data you can trust—and limitations
@@ -52,6 +54,8 @@ This repository contains **public documentation and feedback**, not the producti
 [MinerChainList](https://minerchainlist.com/) ist ein öffentliches technisches Verzeichnis für Proof-of-Work-Netzwerke und Mining-Pools. Vergleiche Poolgebühren, Auszahlungsmodelle, Stratum-Endpunkte und veröffentlichte Messdaten. Fehlende oder alte Daten sind kein Nachweis für aktuelle Aktivität. Mining-Erträge sind nicht garantiert.
 
 **Betreiber eines Mining-Pools?** Nutze das [offizielle Einreichungsformular](https://minerchainlist.com/submit/pool). Gib Coin/Netzwerk, Poolname, öffentliche Webseite, Stratum-Endpunkt, Auszahlungsmodell, Gebühr, Region und optional eine öffentliche Read-only-JSON-API an. Der Basis-Pooleintrag ist kostenlos. Speichere den privaten Statuslink. Jede Aufnahme wird manuell geprüft; eine Bewerbung ist keine automatische Freischaltung. Optionale [Featured-Platzierungen](https://minerchainlist.com/featured) und Publisher-Seiten sind klar gekennzeichnete Werbung für bereits freigegebene Einträge.
+
+**Optionaler Affiliate-Bonus:** Nach manuell freigegebenem Pool-Eintrag kannst du über deinen individuellen Power-Mining-Partnerlink nach einem verifizierten Erstkauf mit bestätigter Provision einmalig 30 Tage Featured erhalten. MinerChainList kann eine Provision erhalten; der Basis-Eintrag ist ohne Kauf kostenlos. [Anleitung und Bedingungen](https://minerchainlist.com/featured).
 
 Coin-Entwickler können ihre Projekte über [Coin einreichen](https://minerchainlist.com/submit/coin) vorstellen; hierfür gelten weiterhin die dort ausgewiesenen Prüfgebühren. Eine Übersicht über die Aktualität der Daten findest du unter [Datenstatus](https://minerchainlist.com/status). Feedback, Fehler und Ideen sind über [GitHub Issues](https://github.com/ati1993de/MinerChainList/issues) willkommen. Private Kontaktdaten, Schlüssel und Zugangsdaten gehören nicht in öffentliche Issues.
 
